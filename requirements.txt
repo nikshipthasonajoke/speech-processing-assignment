@@ -1,0 +1,7 @@
+numpy
+librosa
+scikit-learn
+transformers
+torch
+dtw-python
+soundfile
